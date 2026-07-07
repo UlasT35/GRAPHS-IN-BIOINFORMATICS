@@ -22,3 +22,5 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+code/9606.protein.info.v12.0.txt
+code/9606.protein.links.v12.0.txt
